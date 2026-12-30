@@ -1,12 +1,14 @@
-import AuthPage from "./features/pages/auth.page";
 
+import ProductsPage from "./features/products/pages/products.page"
 
 function App() {
   return (
-    <div>
-      <AuthPage></AuthPage>
-    </div>
+  <>
+
+  <ProductsPage></ProductsPage>
+
+  </>
   )
 }
 
-export default AuthPage
+export default App
